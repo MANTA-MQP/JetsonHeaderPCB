@@ -1,0 +1,24 @@
+# KiCad lock files
+*.lck
+~*.lck
+
+# KiCad backups and autosaves
+*.bak
+*-bak
+*-backups/
+\#auto_saved_files\#
+_autosave-*
+
+# KiCad caches
+fp-info-cache
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# Per-user local settings (layer visibility, open windows, etc.)
+*.kicad_prl
+
+# Fabrication outputs
+gerbers/
+*.gbr
+*.drl
+*.zip

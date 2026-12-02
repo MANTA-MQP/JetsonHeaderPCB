@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MANTA") (type "KiCad") (uri "${KIPRJMOD}/MANTA.pretty") (options "") (descr "MANTA project footprints"))
+)

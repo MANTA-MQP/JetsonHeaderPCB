@@ -1,0 +1,55 @@
+{
+  "board": "C:\\Users\\joffr\\OneDrive\\Documents\\KiCad\\10.0\\projects\\new_project\\new_project.kicad_pcb",
+  "timestamp": "2026-11-18T20:26:13",
+  "total_violations": 4,
+  "violation_counts": {
+    "lib_footprint_mismatch": 4
+  },
+  "severity_counts": {
+    "error": 0,
+    "warning": 4,
+    "info": 0
+  },
+  "violations": [
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "Footprint 'MountingHole_2.7mm' does not match copy in library 'MountingHole'",
+      "location": {
+        "x": 103.54,
+        "y": 72.54,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "Footprint 'MountingHole_2.7mm' does not match copy in library 'MountingHole'",
+      "location": {
+        "x": 123.86,
+        "y": 72.54,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "Footprint 'MountingHole_2.7mm' does not match copy in library 'MountingHole'",
+      "location": {
+        "x": 103.54,
+        "y": 90.32,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "Footprint 'MountingHole_2.7mm' does not match copy in library 'MountingHole'",
+      "location": {
+        "x": 123.86,
+        "y": 90.32,
+        "unit": "mm"
+      }
+    }
+  ]
+}
